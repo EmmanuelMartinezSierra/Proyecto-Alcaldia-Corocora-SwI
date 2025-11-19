@@ -1,0 +1,10 @@
+com\soft1\delegate\ActualizarDatosDelegate.class
+com\soft1\controller\CompletarDocumentosController.class
+com\soft1\entity\SolicitudPQRS.class
+com\soft1\service\SolicitudPQRSService.class
+com\soft1\delegate\NotificarRespuestaDelegate.class
+com\soft1\repository\SolicitudPQRSRepository.class
+com\soft1\delegate\EnviarCorreoDocumentosFaltantesDelegate.class
+com\soft1\delegate\NotificarCierrePQRSDelegate.class
+com\soft1\Application.class
+com\soft1\delegate\RegistrarEnSistemaDelegate.class

@@ -1,0 +1,10 @@
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\Application.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\controller\CompletarDocumentosController.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\delegate\ActualizarDatosDelegate.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\delegate\EnviarCorreoDocumentosFaltantesDelegate.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\delegate\NotificarCierrePQRSDelegate.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\delegate\NotificarRespuestaDelegate.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\delegate\RegistrarEnSistemaDelegate.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\entity\SolicitudPQRS.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\repository\SolicitudPQRSRepository.java
+C:\Users\emman\OneDrive\Escritorio\My-project-U Alcaldia Corocora\src\main\java\com\soft1\service\SolicitudPQRSService.java
